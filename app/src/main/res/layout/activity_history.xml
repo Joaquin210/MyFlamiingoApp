@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Historial de Alarmas"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_gravity="center"
+        android:layout_marginBottom="20dp"/>
+
+    <TableLayout
+        android:id="@+id/tableHistory"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:stretchColumns="1">
+
+        <!-- Encabezado -->
+
+        <TableRow>
+
+            <TextView
+                android:padding="8dp"
+                android:text="Fecha y Hora"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:padding="8dp"
+                android:text="Evento"
+                android:textStyle="bold"/>
+
+        </TableRow>
+
+        <!--
+        El backend agregará aquí las filas.
+
+        Ejemplo:
+
+        24/07/2026 18:30    Alarma Superior Puerto 2
+        24/07/2026 18:41    Sensor Desconectado
+        24/07/2026 19:10    Alarma Inferior Puerto 4
+
+        -->
+
+    </TableLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="20dp">
+
+        <Button
+            android:id="@+id/btnRegresar"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Regresar"/>
+
+        <Space
+            android:layout_width="15dp"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/btnReset"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Borrar historial"/>
+
+    </LinearLayout>
+
+</LinearLayout>
